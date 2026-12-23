@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="EnemyDef" format=3]
+
+[ext_resource type="Script" path="res://scripts/ai/enemy_def.gd" id="1_def"]
+[ext_resource type="Resource" path="res://data/attacks/enemy_captain.tres" id="2_atk"]
+[ext_resource type="SpriteFrames" path="res://assets/art/enemies/shield_frames.tres" id="3_spr"]
+
+[resource]
+script = ExtResource("1_def")
+id = "bramble_captain"
+display_name = "棘铠队长"
+max_hp = 380.0
+damage = 18.0
+speed = 95.0
+behavior = "captain"
+observe_tag = "冲锋·召唤"
+attack = ExtResource("2_atk")
+attack_range = 70.0
+combo_count = 1
+block_ratio = 0.55
+block_arc_degrees = 120.0
+block_knockback_scale = 0.2
+knockback_resist = 0.45
+sprite_frames = ExtResource("3_spr")
+sprite_scale = 2.4

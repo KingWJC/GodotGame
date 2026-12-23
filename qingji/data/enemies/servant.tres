@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="EnemyDef" format=3]
+
+[ext_resource type="Script" path="res://scripts/ai/enemy_def.gd" id="1_def"]
+[ext_resource type="Resource" path="res://data/attacks/enemy_servant.tres" id="2_atk"]
+[ext_resource type="SpriteFrames" path="res://assets/art/enemies/servant_frames.tres" id="3_0hmf1"]
+
+[resource]
+script = ExtResource("1_def")
+id = "servant"
+display_name = "深渊仆从"
+max_hp = 70.0
+damage = 10.0
+speed = 95.0
+behavior = "servant"
+observe_tag = "假动作"
+attack = ExtResource("2_atk")
+feint_pause_frames = 9
+explode_delay_frames = 30
+explode_radius = 56.0
+sprite_frames = ExtResource("3_0hmf1")

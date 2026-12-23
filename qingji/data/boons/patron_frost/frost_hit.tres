@@ -1,0 +1,19 @@
+﻿[gd_resource type="Resource" script_class="BoonDef" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/items/boon_def.gd" id="1"]
+[ext_resource type="Texture2D" path="res://assets/art/props/scroll_ice.png" id="2"]
+
+[resource]
+script = ExtResource("1")
+id = "frost_hit"
+patron_id = "patron_frost"
+display_name = "霜触"
+rarity = "common"
+max_level = 3
+slot = "light"
+effect_id = "frost_on_hit"
+param_a = 45
+param_b = 0
+icon = ExtResource("2")
+description = "武器命中叠短暂霜减速。"
+short_effect = "命中叠霜"

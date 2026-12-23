@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="EnemyDef" format=3]
+
+[ext_resource type="Script" path="res://scripts/ai/enemy_def.gd" id="1_def"]
+[ext_resource type="Resource" path="res://data/attacks/enemy_bandit.tres" id="2_atk"]
+[ext_resource type="SpriteFrames" path="res://assets/art/enemies/bandit_frames.tres" id="3_hn8w4"]
+
+[resource]
+script = ExtResource("1_def")
+id = "bandit"
+display_name = "荒野流寇"
+max_hp = 60.0
+damage = 8.0
+speed = 100.0
+observe_tag = "近战"
+attack = ExtResource("2_atk")
+sprite_frames = ExtResource("3_hn8w4")

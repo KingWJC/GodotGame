@@ -1,0 +1,19 @@
+﻿[gd_resource type="Resource" script_class="BoonDef" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/items/boon_def.gd" id="1"]
+[ext_resource type="Texture2D" path="res://assets/art/fx/skill_plant_spike.png" id="2"]
+
+[resource]
+script = ExtResource("1")
+id = "wild_bounce"
+patron_id = "patron_wild"
+display_name = "飞棘弹射"
+rarity = "common"
+max_level = 3
+slot = "skill0"
+effect_id = "skill_dmg"
+param_a = 0.1
+param_b = 0
+icon = ExtResource("2")
+description = "技能伤害乘区提升（弹射占位）。"
+short_effect = "技能伤+"

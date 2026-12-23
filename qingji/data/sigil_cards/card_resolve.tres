@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="SigilCardDef" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/items/sigil_card_def.gd" id="1"]
+[ext_resource type="Texture2D" path="res://assets/art/ui/icon_sigil.png" id="2"]
+
+[resource]
+script = ExtResource("1")
+id = "card_resolve"
+display_name = "战意信物"
+cost = 60
+effect_id = "meta_resolve"
+param_a = 15
+strength = 3
+icon = ExtResource("2")
+description = "开局战意 +15（占位）。"

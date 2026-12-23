@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="EnemyDef" format=3]
+
+[ext_resource type="Script" path="res://scripts/ai/enemy_def.gd" id="1_def"]
+[ext_resource type="Resource" path="res://data/attacks/enemy_lancer.tres" id="2_atk"]
+[ext_resource type="SpriteFrames" path="res://assets/art/enemies/lancer_frames.tres" id="3_8saok"]
+
+[resource]
+script = ExtResource("1_def")
+id = "lancer"
+display_name = "寒霜枪骑"
+max_hp = 280.0
+damage = 14.0
+speed = 110.0
+behavior = "lancer"
+observe_tag = "三连突刺"
+attack = ExtResource("2_atk")
+attack_range = 48.0
+combo_count = 3
+knockback_resist = 0.4
+sprite_frames = ExtResource("3_8saok")

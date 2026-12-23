@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="RelicDef" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/items/relic_def.gd" id="1_relic"]
+[ext_resource type="Texture2D" path="res://assets/art/ui/icon_relic_thorns.png" id="2_icon"]
+
+[resource]
+script = ExtResource("1_relic")
+id = "relic_thorns"
+display_name = "荆棘甲"
+rarity = "rare"
+effect = "thorns"
+icon = ExtResource("2_icon")
+description = "荆棘甲：受击反伤。"
+short_effect = "受击反弹 20×层"

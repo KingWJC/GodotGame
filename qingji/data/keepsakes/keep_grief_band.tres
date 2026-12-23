@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="KeepsakeDef" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/items/keepsake_def.gd" id="1"]
+[ext_resource type="Texture2D" path="res://assets/art/ui/icon_stat.png" id="2"]
+
+[resource]
+script = ExtResource("1")
+id = "keep_grief_band"
+display_name = "连败腕带"
+effect_id = "start_hp"
+param_a = 20
+unlock_flag = ""
+icon = ExtResource("2")
+description = "连死后解锁；开局生命 +20（占位）。"

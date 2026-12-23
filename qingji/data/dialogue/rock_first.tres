@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="DialogueDef" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/story/dialogue_def.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "rock_first"
+npc_id = "npc_rock"
+trigger = "first_meet"
+once = true
+lines = PackedStringArray("岩山只守自家门，我不当石墙了。", "你若真要停战，我出力扛伤。氏族当我叛徒——随便。")

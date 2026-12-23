@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="EnemyDef" format=3]
+
+[ext_resource type="Script" path="res://scripts/ai/enemy_def.gd" id="1_def"]
+[ext_resource type="Resource" path="res://data/attacks/enemy_shield.tres" id="2_atk"]
+[ext_resource type="SpriteFrames" path="res://assets/art/enemies/shield_frames.tres" id="3_ggo3b"]
+
+[resource]
+script = ExtResource("1_def")
+id = "shield"
+display_name = "岩山盾卫"
+max_hp = 120.0
+damage = 11.0
+speed = 65.0
+behavior = "shield"
+observe_tag = "正面格挡"
+attack = ExtResource("2_atk")
+block_ratio = 0.7
+block_knockback_scale = 0.25
+sprite_frames = ExtResource("3_ggo3b")

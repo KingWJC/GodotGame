@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="RelicDef" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/items/relic_def.gd" id="1_relic"]
+[ext_resource type="Texture2D" path="res://assets/art/ui/icon_relic_rage.png" id="2_icon"]
+
+[resource]
+script = ExtResource("1_relic")
+id = "relic_rage"
+display_name = "战意怒焰"
+rarity = "common"
+effect = "rage"
+icon = ExtResource("2_icon")
+description = "战意怒焰：获得战意时额外加成。"
+short_effect = "战意获取 +50%"

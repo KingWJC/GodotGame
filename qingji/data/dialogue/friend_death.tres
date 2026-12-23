@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="DialogueDef" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/story/dialogue_def.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "friend_death"
+npc_id = "npc_friend"
+trigger = "death"
+once = false
+lines = PackedStringArray("又摔回来了？伤不致命就行。", "下次换条路，或者换个祝福。")
+unlock_keepsake = ""

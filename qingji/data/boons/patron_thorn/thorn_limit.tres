@@ -1,0 +1,19 @@
+﻿[gd_resource type="Resource" script_class="BoonDef" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/items/boon_def.gd" id="1"]
+[ext_resource type="Texture2D" path="res://assets/art/fx/skill_circular.png" id="2"]
+
+[resource]
+script = ExtResource("1")
+id = "thorn_limit"
+patron_id = "patron_thorn"
+display_name = "破限刺环"
+rarity = "common"
+max_level = 3
+slot = "limit"
+effect_id = "limit_ring"
+param_a = 0.15
+param_b = 96
+icon = ExtResource("2")
+description = "破限额外刺环伤害（proc）。"
+short_effect = "破限刺环"

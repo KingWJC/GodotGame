@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="RegionDef" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/run/region_def.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "biome_1"
+display_name = "青棘残垣"
+node_count = 10
+combat = 5
+elite = 1
+treasure = 1
+shop = 1
+event = 1
+fountain = 0
+boss = 1
+combat_scenes = PackedStringArray("res://scenes/rooms/room_arena.tscn", "res://scenes/rooms/room_pillars.tscn", "res://scenes/rooms/room_corridor.tscn")
+elite_scene = "res://scenes/rooms/room_elite.tscn"
+treasure_scene = "res://scenes/rooms/room_treasure.tscn"
+shop_scene = "res://scenes/rooms/room_shop.tscn"
+event_scene = "res://scenes/rooms/room_fountain.tscn"
+fountain_scene = "res://scenes/rooms/room_fountain.tscn"
+boss_scene = "res://scenes/rooms/room_boss.tscn"

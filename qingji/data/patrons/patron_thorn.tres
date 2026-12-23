@@ -1,0 +1,12 @@
+﻿[gd_resource type="Resource" script_class="PatronDef" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/items/patron_def.gd" id="1"]
+[ext_resource type="Texture2D" path="res://assets/art/fx/skill_plant.png" id="2"]
+
+[resource]
+script = ExtResource("1")
+id = "patron_thorn"
+display_name = "青棘"
+theme_color = Color(0.45, 0.75, 0.4, 1)
+icon = ExtResource("2")
+description = "荆棘、连击与反伤"

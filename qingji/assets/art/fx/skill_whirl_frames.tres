@@ -1,0 +1,60 @@
+[gd_resource type="SpriteFrames" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/art/fx/skill_whirl.png" id="1_c42ae"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_83xy6"]
+atlas = ExtResource("1_c42ae")
+region = Rect2(0, 0, 54, 55)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_y1ouk"]
+atlas = ExtResource("1_c42ae")
+region = Rect2(54, 0, 54, 55)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tpebi"]
+atlas = ExtResource("1_c42ae")
+region = Rect2(108, 0, 54, 55)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1mgw1"]
+atlas = ExtResource("1_c42ae")
+region = Rect2(162, 0, 54, 55)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tum2x"]
+atlas = ExtResource("1_c42ae")
+region = Rect2(216, 0, 54, 55)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_n8bmd"]
+atlas = ExtResource("1_c42ae")
+region = Rect2(270, 0, 54, 55)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3hxb8"]
+atlas = ExtResource("1_c42ae")
+region = Rect2(324, 0, 54, 55)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_83xy6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_y1ouk")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_tpebi")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1mgw1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_tum2x")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_n8bmd")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3hxb8")
+}],
+"loop": 0,
+"name": &"play",
+"speed": 18.0
+}]

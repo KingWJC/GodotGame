@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="DialogueDef" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/story/dialogue_def.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "friend_truth"
+npc_id = "npc_friend"
+trigger = "truth"
+once = true
+lines = PackedStringArray("你把深渊本源的残录拼出来了。", "毁灭它，或封印共存——两条路都脏，都伤人。", "我跟着你。但你得选。")
+choice_a_label = "封印共存"
+choice_a_flag = "ending_path=coexist"
+choice_b_label = "仍走斡旋大一统"
+choice_b_flag = "ending_path=mediate"

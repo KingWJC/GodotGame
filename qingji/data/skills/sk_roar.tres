@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="SkillDef" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/items/skill_def.gd" id="1_skill"]
+
+[resource]
+script = ExtResource("1_skill")
+id = "sk_roar"
+display_name = "青棘战吼"
+cooldown_seconds = 10.0
+damage = 0.0
+effect = "roar"
+duration_seconds = 6.0

@@ -1,0 +1,53 @@
+[gd_resource type="SpriteFrames" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/art/fx/skill_spark.png" id="1_i1f45"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0dj1k"]
+atlas = ExtResource("1_i1f45")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_geble"]
+atlas = ExtResource("1_i1f45")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jmdhc"]
+atlas = ExtResource("1_i1f45")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_03y2l"]
+atlas = ExtResource("1_i1f45")
+region = Rect2(96, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vi14o"]
+atlas = ExtResource("1_i1f45")
+region = Rect2(128, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ovosf"]
+atlas = ExtResource("1_i1f45")
+region = Rect2(160, 0, 32, 32)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0dj1k")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_geble")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jmdhc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_03y2l")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vi14o")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ovosf")
+}],
+"loop": 0,
+"name": &"play",
+"speed": 16.0
+}]

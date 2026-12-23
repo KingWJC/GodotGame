@@ -1,0 +1,16 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/rooms/pace.gd" id="1_pace"]
+
+[resource]
+script = ExtResource("1_pace")
+trash_hp_scale = 1.0
+elite_hp_scale = 1.0
+elite_id = "lancer"
+combat_ids = PackedStringArray("bandit", "archer", "bramble_hound", "spear_militia")
+elite_ids = PackedStringArray("lancer", "bramble_captain", "servant")
+frost_combat_ids = PackedStringArray("ice_thrall", "frost_archer", "ice_splitter")
+frost_elite_ids = PackedStringArray("ice_lance_knight", "frost_archer", "ice_thrall")
+frost_elite_id = "ice_lance_knight"
+elite_knockback_resist = 0.4
+boss_knockback_resist = 0.75

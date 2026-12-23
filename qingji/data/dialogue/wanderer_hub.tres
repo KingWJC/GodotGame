@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="DialogueDef" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/story/dialogue_def.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "wanderer_hub"
+npc_id = "npc_wanderer"
+trigger = "hub_visit"
+once = false
+lines = PackedStringArray("靴子故事讲完了。下一局，记得开箱。")

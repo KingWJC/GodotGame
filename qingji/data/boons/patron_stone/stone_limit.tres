@@ -1,0 +1,19 @@
+﻿[gd_resource type="Resource" script_class="BoonDef" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/items/boon_def.gd" id="1"]
+[ext_resource type="Texture2D" path="res://assets/art/ui/icon_relic_rage.png" id="2"]
+
+[resource]
+script = ExtResource("1")
+id = "stone_limit"
+patron_id = "patron_stone"
+display_name = "破限震地"
+rarity = "common"
+max_level = 3
+slot = "limit"
+effect_id = "limit_quake"
+param_a = 20
+param_b = 0
+icon = ExtResource("2")
+description = "破限附加震地伤害（proc）。"
+short_effect = "破限震地"

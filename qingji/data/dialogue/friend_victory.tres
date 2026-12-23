@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="DialogueDef" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/story/dialogue_def.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "friend_victory"
+npc_id = "npc_friend"
+trigger = "victory"
+once = true
+lines = PackedStringArray("你真的走穿寒窖了。", "拿着。这是族里的信物——出门前选一件纪念品。")
+unlock_keepsake = "keep_friend_token"

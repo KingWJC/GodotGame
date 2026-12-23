@@ -1,0 +1,91 @@
+[gd_scene load_steps=19 format=3]
+
+[ext_resource type="Script" path="res://scripts/player/player_controller.gd" id="1_ctrl"]
+[ext_resource type="Script" path="res://scripts/player/player_motor.gd" id="2_motor"]
+[ext_resource type="Script" path="res://scripts/core/state_machine.gd" id="3_sm"]
+[ext_resource type="Script" path="res://scripts/player/states/idle_state.gd" id="4_idle"]
+[ext_resource type="Script" path="res://scripts/player/states/move_state.gd" id="5_move"]
+[ext_resource type="Script" path="res://scripts/player/states/dash_state.gd" id="6_dash"]
+[ext_resource type="Resource" path="res://data/config/movement.tres" id="7_cfg"]
+[ext_resource type="SpriteFrames" path="res://assets/art/player/player_frames.tres" id="8_frames"]
+[ext_resource type="Script" path="res://scripts/player/player_visual.gd" id="12_vis"]
+[ext_resource type="Script" path="res://scripts/player/states/attack_state.gd" id="9_atk"]
+[ext_resource type="Script" path="res://scripts/combat/weapon_hitbox.gd" id="10_hit"]
+[ext_resource type="Resource" path="res://data/weapons/sword.tres" id="11_wpn"]
+[ext_resource type="Script" path="res://scripts/player/states/charge_heavy_state.gd" id="13_chg"]
+[ext_resource type="Script" path="res://scripts/player/states/heavy_attack_state.gd" id="14_hvy"]
+[ext_resource type="Script" path="res://scripts/player/states/dash_strike_state.gd" id="15_dst"]
+
+[sub_resource type="CircleShape2D" id="Circle_body"]
+radius = 10.0
+
+[sub_resource type="CircleShape2D" id="Circle_hurt"]
+radius = 10.0
+
+[sub_resource type="RectangleShape2D" id="Rect_hit"]
+size = Vector2(8, 8)
+
+[node name="Player" type="CharacterBody2D"]
+collision_layer = 2
+collision_mask = 1
+motion_mode = 1
+script = ExtResource("1_ctrl")
+config = ExtResource("7_cfg")
+weapon = ExtResource("11_wpn")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("Circle_body")
+
+[node name="Sprite2D" type="AnimatedSprite2D" parent="."]
+sprite_frames = ExtResource("8_frames")
+animation = &"idle_right"
+scale = Vector2(2, 2)
+script = ExtResource("12_vis")
+
+[node name="AimPivot" type="Node2D" parent="."]
+
+[node name="Hurtbox" type="Area2D" parent="."]
+collision_layer = 8
+collision_mask = 64
+monitoring = true
+monitorable = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Hurtbox"]
+shape = SubResource("Circle_hurt")
+
+[node name="HitboxWeapon" type="Area2D" parent="."]
+collision_layer = 32
+collision_mask = 16
+monitoring = false
+monitorable = false
+script = ExtResource("10_hit")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="HitboxWeapon"]
+shape = SubResource("Rect_hit")
+
+[node name="Motor" type="Node" parent="."]
+script = ExtResource("2_motor")
+
+[node name="StateMachine" type="Node" parent="."]
+script = ExtResource("3_sm")
+
+[node name="Idle" type="Node" parent="StateMachine"]
+script = ExtResource("4_idle")
+
+[node name="Move" type="Node" parent="StateMachine"]
+script = ExtResource("5_move")
+
+[node name="Dash" type="Node" parent="StateMachine"]
+script = ExtResource("6_dash")
+
+[node name="Attack" type="Node" parent="StateMachine"]
+script = ExtResource("9_atk")
+
+[node name="ChargeHeavy" type="Node" parent="StateMachine"]
+script = ExtResource("13_chg")
+
+[node name="HeavyAttack" type="Node" parent="StateMachine"]
+script = ExtResource("14_hvy")
+
+[node name="DashStrike" type="Node" parent="StateMachine"]
+script = ExtResource("15_dst")

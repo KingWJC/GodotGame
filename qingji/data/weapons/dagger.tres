@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="WeaponDef" load_steps=8 format=3]
+
+[ext_resource type="Script" path="res://scripts/combat/weapon_def.gd" id="1_wpn"]
+[ext_resource type="Resource" path="res://data/attacks/dagger_l1.tres" id="2_l1"]
+[ext_resource type="Resource" path="res://data/attacks/dagger_l2.tres" id="3_l2"]
+[ext_resource type="Resource" path="res://data/attacks/dagger_l3.tres" id="4_l3"]
+[ext_resource type="Resource" path="res://data/attacks/dagger_heavy.tres" id="5_hv"]
+[ext_resource type="Resource" path="res://data/attacks/dagger_limit.tres" id="6_lm"]
+[ext_resource type="Texture2D" path="res://assets/art/ui/icon_weapon_dagger.png" id="7_icon"]
+
+[resource]
+script = ExtResource("1_wpn")
+id = "dagger"
+display_name = "荒野双匕"
+base_damage = 18.0
+crit_chance_bonus = 0.05
+icon = ExtResource("7_icon")
+description = "荒野游侠短刃。攻速快、判定短，暴击率 +5%。"
+short_effect = "快 / 暴击+5%"
+light_1 = ExtResource("2_l1")
+light_2 = ExtResource("3_l2")
+light_3 = ExtResource("4_l3")
+heavy = ExtResource("5_hv")
+limit_break = ExtResource("6_lm")

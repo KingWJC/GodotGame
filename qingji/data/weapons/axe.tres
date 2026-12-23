@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="WeaponDef" load_steps=8 format=3]
+
+[ext_resource type="Script" path="res://scripts/combat/weapon_def.gd" id="1_wpn"]
+[ext_resource type="Resource" path="res://data/attacks/axe_l1.tres" id="2_l1"]
+[ext_resource type="Resource" path="res://data/attacks/axe_l2.tres" id="3_l2"]
+[ext_resource type="Resource" path="res://data/attacks/axe_l3.tres" id="4_l3"]
+[ext_resource type="Resource" path="res://data/attacks/axe_heavy.tres" id="5_hv"]
+[ext_resource type="Resource" path="res://data/attacks/axe_limit.tres" id="6_lm"]
+[ext_resource type="Texture2D" path="res://assets/art/ui/icon_weapon_axe.png" id="7_icon"]
+
+[resource]
+script = ExtResource("1_wpn")
+id = "axe"
+display_name = "岩山巨斧"
+base_damage = 45.0
+crit_chance_bonus = 0.0
+icon = ExtResource("7_icon")
+description = "岩山重甲制式。前摇更长、判定更大，第三段击退强。"
+short_effect = "重 / 三段击退"
+light_1 = ExtResource("2_l1")
+light_2 = ExtResource("3_l2")
+light_3 = ExtResource("4_l3")
+heavy = ExtResource("5_hv")
+limit_break = ExtResource("6_lm")

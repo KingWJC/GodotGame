@@ -1,0 +1,19 @@
+﻿[gd_resource type="Resource" script_class="BoonDef" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/items/boon_def.gd" id="1"]
+[ext_resource type="Texture2D" path="res://assets/art/ui/icon_stat.png" id="2"]
+
+[resource]
+script = ExtResource("1")
+id = "thorn_killheal"
+patron_id = "patron_thorn"
+display_name = "棘血回春"
+rarity = "common"
+max_level = 3
+slot = "skill0"
+effect_id = "on_kill_heal"
+param_a = 4
+param_b = 0
+icon = ExtResource("2")
+description = "击杀回复 HP（占位 4×等级）。"
+short_effect = "击杀回血"

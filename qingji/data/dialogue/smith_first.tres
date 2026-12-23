@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="DialogueDef" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/story/dialogue_def.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "smith_first"
+npc_id = "npc_smith"
+trigger = "first_meet"
+once = true
+lines = PackedStringArray("武器架归我管。", "徽记够了告诉我，双匕和巨斧都能打。")
+unlock_keepsake = ""

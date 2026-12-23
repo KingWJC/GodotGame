@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="SkillDef" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/items/skill_def.gd" id="1_skill"]
+
+[resource]
+script = ExtResource("1_skill")
+id = "sk_thrust"
+display_name = "荆棘突刺"
+cooldown_seconds = 5.0
+damage = 140.0
+effect = "thrust"
+radius = 56.0
+knockback = 220.0
+dash_distance = 120.0

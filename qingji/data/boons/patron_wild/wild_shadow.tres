@@ -1,0 +1,19 @@
+﻿[gd_resource type="Resource" script_class="BoonDef" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/items/boon_def.gd" id="1"]
+[ext_resource type="Texture2D" path="res://assets/art/fx/skill_smoke.png" id="2"]
+
+[resource]
+script = ExtResource("1")
+id = "wild_shadow"
+patron_id = "patron_wild"
+display_name = "影步残伤"
+rarity = "common"
+max_level = 3
+slot = "limit"
+effect_id = "blink_damage"
+param_a = 15
+param_b = 0
+icon = ExtResource("2")
+description = "影步落地残影伤（proc）；破限槽占位也可触发技能钩。"
+short_effect = "影步残伤"

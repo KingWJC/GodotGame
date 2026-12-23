@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="EnemyDef" format=3]
+
+[ext_resource type="Script" path="res://scripts/ai/enemy_def.gd" id="1_def"]
+[ext_resource type="Resource" path="res://data/attacks/enemy_archer.tres" id="2_atk"]
+[ext_resource type="SpriteFrames" path="res://assets/art/enemies/archer_frames.tres" id="3_8gvap"]
+
+[resource]
+script = ExtResource("1_def")
+id = "archer"
+display_name = "荒野弓手"
+max_hp = 40.0
+damage = 7.0
+speed = 85.0
+behavior = "archer"
+observe_tag = "远程"
+attack = ExtResource("2_atk")
+keep_range = 180.0
+sprite_frames = ExtResource("3_8gvap")

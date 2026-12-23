@@ -1,0 +1,53 @@
+[gd_resource type="SpriteFrames" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/art/fx/skill_thrust.png" id="1_yk606"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_y20bo"]
+atlas = ExtResource("1_yk606")
+region = Rect2(0, 0, 66, 50)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_e8xj2"]
+atlas = ExtResource("1_yk606")
+region = Rect2(66, 0, 66, 50)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_d3dj1"]
+atlas = ExtResource("1_yk606")
+region = Rect2(132, 0, 66, 50)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_elo3u"]
+atlas = ExtResource("1_yk606")
+region = Rect2(198, 0, 66, 50)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0xj3n"]
+atlas = ExtResource("1_yk606")
+region = Rect2(264, 0, 66, 50)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_n1s8p"]
+atlas = ExtResource("1_yk606")
+region = Rect2(330, 0, 66, 50)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_y20bo")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_e8xj2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_d3dj1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_elo3u")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0xj3n")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_n1s8p")
+}],
+"loop": 0,
+"name": &"play",
+"speed": 18.0
+}]

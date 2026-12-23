@@ -1,0 +1,24 @@
+﻿[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/rooms/room_arena.gd" id="1_room"]
+[ext_resource type="Script" path="res://scripts/rooms/room_camera.gd" id="2_cam"]
+
+[node name="RoomFrost" type="Node2D"]
+script = ExtResource("1_room")
+layout = "combat"
+def_path = "res://data/rooms/frost_arena.tres"
+
+[node name="Ground" type="TileMapLayer" parent="."]
+collision_enabled = false
+
+[node name="Walls" type="TileMapLayer" parent="."]
+collision_enabled = true
+
+[node name="YSortEntities" type="Node2D" parent="."]
+y_sort_enabled = true
+
+[node name="PlayerSpawn" type="Marker2D" parent="."]
+position = Vector2(320, 192)
+
+[node name="Camera2D" type="Camera2D" parent="."]
+script = ExtResource("2_cam")

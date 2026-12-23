@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="EnemyDef" format=3]
+
+[ext_resource type="Script" path="res://scripts/ai/enemy_def.gd" id="1_def"]
+[ext_resource type="Resource" path="res://data/attacks/enemy_thrower.tres" id="2_atk"]
+[ext_resource type="SpriteFrames" path="res://assets/art/enemies/archer_frames.tres" id="3_spr"]
+
+[resource]
+script = ExtResource("1_def")
+id = "spear_militia"
+display_name = "投矛民兵"
+max_hp = 95.0
+damage = 14.0
+speed = 110.0
+behavior = "thrower"
+observe_tag = "投矛"
+attack = ExtResource("2_atk")
+attack_range = 200.0
+keep_range = 170.0
+knockback_resist = 0.05
+sprite_frames = ExtResource("3_spr")
+sprite_scale = 2.1

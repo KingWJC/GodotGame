@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="MovementConfig" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/player/movement_config.gd" id="1_cfg"]
+
+[resource]
+script = ExtResource("1_cfg")
+speed = 165.0
+acceleration = 1800.0
+friction = 2200.0
+dash_charges = 2
+dash_recharge_seconds = 0.6
+dash_distance = 110.0
+dash_duration_seconds = 0.18
+dash_invuln_seconds = 0.14
+hit_invuln_seconds = 0.55
+base_max_hp = 250.0
+vigor_hp_bonus = 20.0

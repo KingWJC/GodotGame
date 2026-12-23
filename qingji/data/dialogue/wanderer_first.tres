@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="DialogueDef" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/story/dialogue_def.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "wanderer_first"
+npc_id = "npc_wanderer"
+trigger = "first_meet"
+once = true
+lines = PackedStringArray("我哪族都不是。情报换一碗汤。", "深渊使者换面具不换靴。你若在追真相，宝箱和战场残页里还有封存件。")

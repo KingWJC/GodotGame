@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="VisualConfig" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/rooms/visual_config.gd" id="1_vis"]
+
+[resource]
+script = ExtResource("1_vis")
+canvas_modulate = Color(0.72, 0.78, 0.92, 1)
+torch_color = Color(1, 0.72, 0.35, 1)
+torch_energy = 0.85
+torch_radius = 110.0
+cool_light_color = Color(0.45, 0.7, 1, 1)
+cool_light_energy = 0.55
+cool_light_radius = 140.0
+vignette_strength = 0.62
+shadow_scale = Vector2(1.1, 0.35)
+shadow_modulate = Color(0, 0, 0, 0.35)
+shadow_offset = Vector2(0, 10)
+max_point_lights = 5
+max_occluders = 12
+particle_amount = 18
+player_light_energy = 0.35
+player_light_radius = 90.0
+flicker_amp = 0.08
+fog_alpha = 0.18
+ray_alpha = 0.12

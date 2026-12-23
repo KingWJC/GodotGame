@@ -1,0 +1,46 @@
+[gd_resource type="SpriteFrames" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/art/fx/skill_aura.png" id="1_tex"]
+
+[sub_resource type="AtlasTexture" id="a0"]
+atlas = ExtResource("1_tex")
+region = Rect2(0, 0, 25, 24)
+
+[sub_resource type="AtlasTexture" id="a1"]
+atlas = ExtResource("1_tex")
+region = Rect2(25, 0, 25, 24)
+
+[sub_resource type="AtlasTexture" id="a2"]
+atlas = ExtResource("1_tex")
+region = Rect2(50, 0, 25, 24)
+
+[sub_resource type="AtlasTexture" id="a3"]
+atlas = ExtResource("1_tex")
+region = Rect2(75, 0, 25, 24)
+
+[sub_resource type="AtlasTexture" id="a4"]
+atlas = ExtResource("1_tex")
+region = Rect2(100, 0, 25, 24)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("a0")
+}, {
+"duration": 1.0,
+"texture": SubResource("a1")
+}, {
+"duration": 1.0,
+"texture": SubResource("a2")
+}, {
+"duration": 1.0,
+"texture": SubResource("a3")
+}, {
+"duration": 1.0,
+"texture": SubResource("a4")
+}],
+"loop": true,
+"name": &"play",
+"speed": 10.0
+}]

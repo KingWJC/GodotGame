@@ -1,0 +1,20 @@
+﻿[gd_resource type="Resource" script_class="RoomDef" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/rooms/room_def.gd" id="1_def"]
+
+[resource]
+script = ExtResource("1_def")
+id = "frost_fountain"
+type = "event"
+scene = "res://scenes/rooms/room_frost_fountain.tscn"
+width_tiles = 24
+height_tiles = 14
+layout = "event"
+camera_mode = "follow"
+wave_min = 0
+wave_max = 0
+wave_gap_frames = 90
+enemies_per_wave_min = 2
+enemies_per_wave_max = 3
+tileset_path = "res://data/tilesets/frost_v2.tres"
+theme_id = "frost"

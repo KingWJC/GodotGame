@@ -1,0 +1,65 @@
+[gd_scene load_steps=7 format=3]
+
+[ext_resource type="Script" path="res://scripts/ai/enemy_controller.gd" id="1_enemy"]
+[ext_resource type="Script" path="res://scripts/ai/enemy_hitbox.gd" id="2_hit"]
+
+[sub_resource type="CircleShape2D" id="Circle_body"]
+radius = 10.0
+
+[sub_resource type="CircleShape2D" id="Circle_hurt"]
+radius = 14.0
+
+[sub_resource type="RectangleShape2D" id="Rect_hit"]
+size = Vector2(8, 8)
+
+[sub_resource type="CircleShape2D" id="Circle_blast"]
+radius = 56.0
+
+[node name="Enemy" type="CharacterBody2D"]
+collision_layer = 4
+collision_mask = 1
+motion_mode = 1
+script = ExtResource("1_enemy")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("Circle_body")
+
+[node name="Sprite2D" type="AnimatedSprite2D" parent="."]
+
+[node name="Hurtbox" type="Area2D" parent="."]
+collision_layer = 16
+collision_mask = 0
+monitoring = false
+monitorable = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Hurtbox"]
+shape = SubResource("Circle_hurt")
+
+[node name="Hitbox" type="Area2D" parent="."]
+collision_layer = 64
+collision_mask = 8
+monitoring = false
+monitorable = false
+script = ExtResource("2_hit")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Hitbox"]
+shape = SubResource("Rect_hit")
+
+[node name="Blast" type="Area2D" parent="."]
+collision_layer = 64
+collision_mask = 8
+monitoring = false
+monitorable = false
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Blast"]
+shape = SubResource("Circle_blast")
+
+[node name="ObserveLabel" type="Label" parent="."]
+visible = false
+offset_left = -48.0
+offset_top = -86.0
+offset_right = 48.0
+offset_bottom = -40.0
+theme_override_font_sizes/font_size = 12
+horizontal_alignment = 1
+mouse_filter = 2

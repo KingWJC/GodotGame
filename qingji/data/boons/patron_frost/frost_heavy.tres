@@ -1,0 +1,19 @@
+﻿[gd_resource type="Resource" script_class="BoonDef" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/items/boon_def.gd" id="1"]
+[ext_resource type="Texture2D" path="res://assets/art/props/scroll_ice.png" id="2"]
+
+[resource]
+script = ExtResource("1")
+id = "frost_heavy"
+patron_id = "patron_frost"
+display_name = "霜重易伤"
+rarity = "common"
+max_level = 3
+slot = "heavy"
+effect_id = "heavy_vuln"
+param_a = 0.12
+param_b = 0
+icon = ExtResource("2")
+description = "重击伤害乘区提升（占位）。"
+short_effect = "重击易伤"

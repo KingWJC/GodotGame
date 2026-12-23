@@ -1,0 +1,39 @@
+[gd_resource type="SpriteFrames" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/art/fx/skill_shot.png" id="1_p7njb"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mv1l5"]
+atlas = ExtResource("1_p7njb")
+region = Rect2(0, 0, 24, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hrkuh"]
+atlas = ExtResource("1_p7njb")
+region = Rect2(24, 0, 24, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gxd0q"]
+atlas = ExtResource("1_p7njb")
+region = Rect2(48, 0, 24, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kt8qj"]
+atlas = ExtResource("1_p7njb")
+region = Rect2(72, 0, 24, 24)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mv1l5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hrkuh")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gxd0q")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kt8qj")
+}],
+"loop": 0,
+"name": &"play",
+"speed": 12.0
+}]

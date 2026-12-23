@@ -1,0 +1,30 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/rooms/room_arena.gd" id="1_room"]
+[ext_resource type="Script" path="res://scripts/rooms/room_camera.gd" id="2_cam"]
+
+[node name="RoomPillars" type="Node2D"]
+script = ExtResource("1_room")
+layout = "combat"
+def_path = "res://data/rooms/room_pillars.tres"
+
+[node name="Ground" type="TileMapLayer" parent="."]
+collision_enabled = false
+
+[node name="Walls" type="TileMapLayer" parent="."]
+collision_enabled = true
+
+[node name="PlayerSpawn" type="Marker2D" parent="."]
+position = Vector2(96, 180)
+
+[node name="Camera2D" type="Camera2D" parent="."]
+position = Vector2(320, 192)
+limit_left = 0
+limit_top = 0
+limit_right = 640
+limit_bottom = 384
+limit_smoothed = false
+position_smoothing_enabled = false
+drag_horizontal_enabled = false
+drag_vertical_enabled = false
+script = ExtResource("2_cam")

@@ -1,0 +1,19 @@
+﻿[gd_resource type="Resource" script_class="BoonDef" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/items/boon_def.gd" id="1"]
+[ext_resource type="Texture2D" path="res://assets/art/ui/icon_relic.png" id="2"]
+
+[resource]
+script = ExtResource("1")
+id = "stone_guard"
+patron_id = "patron_stone"
+display_name = "岩肤"
+rarity = "common"
+max_level = 3
+slot = "skill1"
+effect_id = "incoming_reduc"
+param_a = 0.08
+param_b = 0
+icon = ExtResource("2")
+description = "受到伤害降低（占位 8%×级）。"
+short_effect = "减伤"

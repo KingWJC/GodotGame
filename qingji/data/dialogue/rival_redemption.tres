@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="DialogueDef" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/story/dialogue_def.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "rival_redemption"
+npc_id = "npc_rival"
+trigger = "redemption"
+once = true
+lines = PackedStringArray("（宿敌站在营火边，刀尖向下）", "寒霜高层要我杀你。可我读过那些残页——仇恨是种子，播种者不露面。", "我可以继续做氏族的刀，也可以……把刀插在谎上。", "你接不接我？")
+choice_a_label = "接纳宿敌入伙"
+choice_a_flag = "rival_allied"
+choice_b_label = "拒绝（刀锋依旧）"
+choice_b_flag = "rival_refused"

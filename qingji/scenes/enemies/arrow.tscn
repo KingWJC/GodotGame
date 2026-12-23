@@ -1,0 +1,16 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/ai/arrow.gd" id="1_arrow"]
+
+[sub_resource type="CircleShape2D" id="Circle_arrow"]
+radius = 4.0
+
+[node name="Arrow" type="Area2D"]
+collision_layer = 256
+collision_mask = 8
+monitoring = true
+monitorable = false
+script = ExtResource("1_arrow")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("Circle_arrow")

@@ -1,0 +1,80 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/meta/hub.gd" id="1_hub"]
+[ext_resource type="PackedScene" path="res://scenes/player/player.tscn" id="2_player"]
+
+[node name="Hub" type="Node2D"]
+script = ExtResource("1_hub")
+
+[node name="Player" parent="." instance=ExtResource("2_player")]
+position = Vector2(320, 280)
+
+[node name="UI" type="CanvasLayer" parent="."]
+
+[node name="Title" type="Label" parent="UI"]
+offset_left = 280.0
+offset_top = 16.0
+offset_right = 400.0
+offset_bottom = 40.0
+theme_override_font_sizes/font_size = 16
+text = "营地"
+
+[node name="SigilLabel" type="Label" parent="UI"]
+offset_left = 16.0
+offset_top = 16.0
+offset_right = 180.0
+offset_bottom = 40.0
+theme_override_font_sizes/font_size = 12
+text = "徽记 0"
+
+[node name="WeaponRack" type="Button" parent="UI"]
+offset_left = 24.0
+offset_top = 80.0
+offset_right = 160.0
+offset_bottom = 124.0
+theme_override_font_sizes/font_size = 16
+text = "武器架"
+
+[node name="SkillStone" type="Button" parent="UI"]
+offset_left = 248.0
+offset_top = 80.0
+offset_right = 392.0
+offset_bottom = 124.0
+theme_override_font_sizes/font_size = 16
+text = "技能碑"
+
+[node name="RelicTable" type="Button" parent="UI"]
+offset_left = 472.0
+offset_top = 80.0
+offset_right = 616.0
+offset_bottom = 124.0
+theme_override_font_sizes/font_size = 16
+text = "遗物台"
+
+[node name="DepartDoor" type="Button" parent="UI"]
+offset_left = 248.0
+offset_top = 200.0
+offset_right = 392.0
+offset_bottom = 244.0
+theme_override_font_sizes/font_size = 16
+text = "出发"
+
+[node name="ShopPanel" type="Panel" parent="UI"]
+visible = false
+offset_left = 160.0
+offset_top = 40.0
+offset_right = 480.0
+offset_bottom = 340.0
+
+[node name="CloseShop" type="Button" parent="UI/ShopPanel"]
+offset_left = 240.0
+offset_top = 8.0
+offset_right = 304.0
+offset_bottom = 36.0
+text = "关闭"
+
+[node name="List" type="VBoxContainer" parent="UI/ShopPanel"]
+offset_left = 12.0
+offset_top = 44.0
+offset_right = 308.0
+offset_bottom = 290.0

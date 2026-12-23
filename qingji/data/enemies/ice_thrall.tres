@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="EnemyDef" format=3]
+
+[ext_resource type="Script" path="res://scripts/ai/enemy_def.gd" id="1_def"]
+[ext_resource type="Resource" path="res://data/attacks/enemy_melee_slow.tres" id="2_atk"]
+[ext_resource type="SpriteFrames" path="res://assets/art/enemies/servant_frames.tres" id="3_spr"]
+
+[resource]
+script = ExtResource("1_def")
+id = "ice_thrall"
+display_name = "冰奴"
+max_hp = 140.0
+damage = 16.0
+speed = 55.0
+behavior = "melee_slow"
+observe_tag = "砸地"
+attack = ExtResource("2_atk")
+attack_range = 44.0
+knockback_resist = 0.35
+sprite_frames = ExtResource("3_spr")
+sprite_scale = 2.3

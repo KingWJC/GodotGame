@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="DialogueDef" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/story/dialogue_def.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "friend_hub"
+npc_id = "npc_friend"
+trigger = "hub_visit"
+once = false
+lines = PackedStringArray("火还在。你想聊就聊，想走就去武器架那边。", "外面乱，但你比乱更硬。")
+unlock_keepsake = ""

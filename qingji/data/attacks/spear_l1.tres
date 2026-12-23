@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="AttackDef" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/combat/attack_def.gd" id="1_atk"]
+
+[resource]
+script = ExtResource("1_atk")
+startup = 8
+active = 4
+recovery = 10
+motion = 1.0
+knockback = 35.0
+hitstop = 0.05
+hitbox_size = Vector2(56, 12)

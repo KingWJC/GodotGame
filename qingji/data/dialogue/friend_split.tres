@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="DialogueDef" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/story/dialogue_def.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "friend_split"
+npc_id = "npc_friend"
+trigger = "split"
+once = true
+lines = PackedStringArray("你还想说服那些记仇的贵族？", "我伤好了，可我不信氏族能握手。", "要不找个安稳地隐居；要不你自己去斡旋——别把我也拖进坟里。", "选一条路。我尊重你，但不一定跟着。")
+choice_a_label = "坚持斡旋五族"
+choice_a_flag = "ending_path=mediate"
+choice_b_label = "带小队独行清剿"
+choice_b_flag = "ending_path=alone"

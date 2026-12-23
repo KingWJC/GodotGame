@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="DialogueDef" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/story/dialogue_def.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "light_first"
+npc_id = "npc_light"
+trigger = "first_meet"
+once = true
+lines = PackedStringArray("修道院要灭一切「染秽」血脉，连伤员也不放过。", "我带走草药。伤不问氏族——你亦是。")

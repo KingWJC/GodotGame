@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="DialogueDef" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/story/dialogue_def.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "light_hub"
+npc_id = "npc_light"
+trigger = "hub_visit"
+once = false
+lines = PackedStringArray("绷带够用。别逞强到死在门外——挚友会骂我。")

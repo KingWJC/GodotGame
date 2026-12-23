@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="DialogueDef" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/story/dialogue_def.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "boon_hub"
+npc_id = "npc_boon"
+trigger = "hub_visit"
+once = false
+lines = PackedStringArray("氏族信物卡在我这儿解锁。", "最多装备三张，别贪。")
+unlock_keepsake = ""

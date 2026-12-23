@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="SkillDef" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/items/skill_def.gd" id="1_skill"]
+
+[resource]
+script = ExtResource("1_skill")
+id = "sk_blink"
+display_name = "荒野影步"
+cooldown_seconds = 5.0
+damage = 40.0
+effect = "blink"
+radius = 48.0
+knockback = 100.0
+duration_seconds = 0.35
+dash_distance = 140.0

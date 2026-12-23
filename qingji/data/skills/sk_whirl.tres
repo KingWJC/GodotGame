@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="SkillDef" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/items/skill_def.gd" id="1_skill"]
+
+[resource]
+script = ExtResource("1_skill")
+id = "sk_whirl"
+display_name = "棘环旋斩"
+cooldown_seconds = 4.0
+damage = 100.0
+effect = "whirl"
+radius = 120.0
+knockback = 160.0

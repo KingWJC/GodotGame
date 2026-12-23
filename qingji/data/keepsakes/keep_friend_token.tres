@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="KeepsakeDef" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/items/keepsake_def.gd" id="1"]
+[ext_resource type="Texture2D" path="res://assets/art/ui/icon_stat.png" id="2"]
+
+[resource]
+script = ExtResource("1")
+id = "keep_friend_token"
+display_name = "挚友信物"
+effect_id = "first_room_sigil"
+param_a = 2
+unlock_flag = ""
+icon = ExtResource("2")
+description = "首间清房徽记 x2（占位）。"

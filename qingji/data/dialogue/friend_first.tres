@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="DialogueDef" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/story/dialogue_def.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "friend_first"
+npc_id = "npc_friend"
+trigger = "first_meet"
+once = true
+lines = PackedStringArray("……你醒了。据点没了，族人也……", "我伤还没好，只能守着这点篝火。你出去，把路走通。", "别忘了——我们还要拼回一个不一样的自己。")
+unlock_keepsake = "keep_starter_leaf"

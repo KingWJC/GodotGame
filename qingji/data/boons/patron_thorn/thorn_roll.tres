@@ -1,0 +1,19 @@
+﻿[gd_resource type="Resource" script_class="BoonDef" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/items/boon_def.gd" id="1"]
+[ext_resource type="Texture2D" path="res://assets/art/fx/skill_plant.png" id="2"]
+
+[resource]
+script = ExtResource("1")
+id = "thorn_roll"
+patron_id = "patron_thorn"
+display_name = "翻滚留刺"
+rarity = "common"
+max_level = 3
+slot = "dash"
+effect_id = "dash_spike"
+param_a = 12
+param_b = 48
+icon = ExtResource("2")
+description = "翻滚结束在脚下爆刺环（二次伤害不触发命中祝福）。"
+short_effect = "翻滚刺环"

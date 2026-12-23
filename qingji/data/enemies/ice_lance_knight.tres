@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="EnemyDef" format=3]
+
+[ext_resource type="Script" path="res://scripts/ai/enemy_def.gd" id="1_def"]
+[ext_resource type="Resource" path="res://data/attacks/enemy_lancer.tres" id="2_atk"]
+[ext_resource type="SpriteFrames" path="res://assets/art/enemies/lancer_frames.tres" id="3_spr"]
+
+[resource]
+script = ExtResource("1_def")
+id = "ice_lance_knight"
+display_name = "冰棱骑士"
+max_hp = 420.0
+damage = 20.0
+speed = 115.0
+behavior = "ice_lancer"
+observe_tag = "三连·冰面"
+attack = ExtResource("2_atk")
+attack_range = 50.0
+combo_count = 3
+knockback_resist = 0.45
+sprite_frames = ExtResource("3_spr")
+sprite_scale = 2.35

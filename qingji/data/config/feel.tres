@@ -1,0 +1,34 @@
+[gd_resource type="Resource" script_class="FeelConfig" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/combat/feel_config.gd" id="1_feel"]
+
+[resource]
+script = ExtResource("1_feel")
+hitstop_scale = 1.0
+shake_hit = 0.42
+shake_block = 0.22
+shake_player_hurt = 0.28
+trauma_decay = 2.2
+shake_max_offset = 6.0
+look_ahead = 18.0
+follow_lerp = 12.0
+zoom_punch = 0.045
+zoom_recover = 8.0
+flash_frames = 6
+float_frames = 36
+float_rise = 28.0
+ghost_count = 3
+ghost_alpha = 0.4
+ghost_life_frames = 10
+spark_count = 5
+spark_speed = 90.0
+slash_scale_1 = 0.95
+slash_scale_2 = 1.2
+slash_scale_3 = 1.55
+sfx_pitch_jitter = 0.08
+heavy_charge_seconds = 0.6
+heavy_charge_mult = 1.3
+heavy_charge_lock_move = true
+heavy_charge_dash_cancel = true
+attack_lunge_px = 6.0
+knockback_decay = 1400.0

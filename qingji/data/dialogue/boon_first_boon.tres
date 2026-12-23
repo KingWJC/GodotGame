@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="DialogueDef" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/story/dialogue_def.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "boon_first_boon"
+npc_id = "npc_boon"
+trigger = "first_boon"
+once = true
+lines = PackedStringArray("第一次带祝福回来？", "记得看槽位冲突——替换前想清楚。")
+unlock_keepsake = ""

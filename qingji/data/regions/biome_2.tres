@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="RegionDef" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/run/region_def.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "biome_2"
+display_name = "寒霜冰窖"
+node_count = 10
+combat = 5
+elite = 1
+treasure = 1
+shop = 1
+event = 1
+fountain = 0
+boss = 1
+combat_scenes = PackedStringArray("res://scenes/rooms/room_frost_arena.tscn", "res://scenes/rooms/room_frost_pillars.tscn", "res://scenes/rooms/room_frost_corridor.tscn")
+elite_scene = "res://scenes/rooms/room_frost_elite.tscn"
+treasure_scene = "res://scenes/rooms/room_frost_treasure.tscn"
+shop_scene = "res://scenes/rooms/room_frost_shop.tscn"
+event_scene = "res://scenes/rooms/room_frost_fountain.tscn"
+fountain_scene = "res://scenes/rooms/room_frost_fountain.tscn"
+boss_scene = "res://scenes/rooms/room_frost_boss.tscn"

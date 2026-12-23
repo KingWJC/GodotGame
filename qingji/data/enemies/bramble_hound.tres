@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="EnemyDef" format=3]
+
+[ext_resource type="Script" path="res://scripts/ai/enemy_def.gd" id="1_def"]
+[ext_resource type="Resource" path="res://data/attacks/enemy_hound.tres" id="2_atk"]
+[ext_resource type="SpriteFrames" path="res://assets/art/enemies/bandit_frames.tres" id="3_spr"]
+
+[resource]
+script = ExtResource("1_def")
+id = "bramble_hound"
+display_name = "棘刺犬"
+max_hp = 80.0
+damage = 12.0
+speed = 160.0
+behavior = "hound"
+observe_tag = "扑咬"
+attack = ExtResource("2_atk")
+attack_range = 52.0
+knockback_resist = 0.1
+sprite_frames = ExtResource("3_spr")
+sprite_scale = 1.7

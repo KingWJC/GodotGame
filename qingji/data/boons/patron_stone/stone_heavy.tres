@@ -1,0 +1,19 @@
+﻿[gd_resource type="Resource" script_class="BoonDef" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/items/boon_def.gd" id="1"]
+[ext_resource type="Texture2D" path="res://assets/art/tiles/pillar_block.png" id="2"]
+
+[resource]
+script = ExtResource("1")
+id = "stone_heavy"
+patron_id = "patron_stone"
+display_name = "崩岩重击"
+rarity = "common"
+max_level = 3
+slot = "heavy"
+effect_id = "heavy_size"
+param_a = 0.2
+param_b = 0
+icon = ExtResource("2")
+description = "重击判定尺寸放大（占位）。"
+short_effect = "重击范围+"

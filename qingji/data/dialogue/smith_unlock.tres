@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="DialogueDef" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/story/dialogue_def.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "smith_unlock"
+npc_id = "npc_smith"
+trigger = "unlock_weapon"
+once = false
+lines = PackedStringArray("新家伙顺手吗？", "刃口要自己养，别指望我跟到战场。")
+unlock_keepsake = ""

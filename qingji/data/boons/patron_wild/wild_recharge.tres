@@ -1,0 +1,19 @@
+﻿[gd_resource type="Resource" script_class="BoonDef" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/items/boon_def.gd" id="1"]
+[ext_resource type="Texture2D" path="res://assets/art/ui/icon_relic_plume.png" id="2"]
+
+[resource]
+script = ExtResource("1")
+id = "wild_recharge"
+patron_id = "patron_wild"
+display_name = "迅羽"
+rarity = "common"
+max_level = 3
+slot = "dash"
+effect_id = "dash_recharge"
+param_a = -0.1
+param_b = 0
+icon = ExtResource("2")
+description = "翻滚回充缩短（占位 -0.1s×级）。"
+short_effect = "回充-"

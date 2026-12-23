@@ -1,0 +1,36 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://scripts/run/run_root.gd" id="1_run"]
+[ext_resource type="PackedScene" path="res://scenes/player/player.tscn" id="2_player"]
+[ext_resource type="Script" path="res://scripts/run/hud.gd" id="3_hud"]
+
+[node name="Run" type="Node2D"]
+script = ExtResource("1_run")
+
+[node name="RoomHost" type="Node2D" parent="."]
+
+[node name="Player" parent="." instance=ExtResource("2_player")]
+position = Vector2(320, 192)
+
+[node name="UI" type="CanvasLayer" parent="."]
+
+[node name="Hud" type="Control" parent="UI"]
+script = ExtResource("3_hud")
+
+[node name="ContinueButton" type="Button" parent="UI"]
+visible = false
+offset_left = 400.0
+offset_top = 468.0
+offset_right = 560.0
+offset_bottom = 508.0
+text = "继续"
+
+[node name="Fade" type="ColorRect" parent="UI"]
+modulate = Color(1, 1, 1, 0)
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0, 0, 0, 1)

@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="DialogueDef" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/story/dialogue_def.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "light_arc"
+npc_id = "npc_light"
+trigger = "personal"
+once = true
+lines = PackedStringArray("修道院叫我叛徒。药箱还在。", "净化名单上有你的族名——我划掉了。划掉墨迹，比划掉人命难。")

@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="LevelsConfig" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/rooms/levels_config.gd" id="1_cfg"]
+
+[resource]
+script = ExtResource("1_cfg")
+treasure_give_relic = true
+treasure_sigil_amount = 25
+shop_heal_cost = 30
+shop_heal_amount = 40.0
+shop_relic_cost = 50
+shop_stat_cost = 35
+shop_stat_amount = 1
+shop_stat_name = "might"
+event_heal_amount = 50.0
+event_risk_hp_cost = 30.0
+event_risk_gives_relic = true
+route_timeout_frames = 600

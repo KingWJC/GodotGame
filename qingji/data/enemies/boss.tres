@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="EnemyDef" format=3]
+
+[ext_resource type="Script" path="res://scripts/ai/enemy_def.gd" id="1_def"]
+[ext_resource type="Resource" path="res://data/attacks/boss_triple.tres" id="2_atk"]
+[ext_resource type="SpriteFrames" path="res://assets/art/enemies/boss_frames.tres" id="3_xkhrp"]
+
+[resource]
+script = ExtResource("1_def")
+id = "frost_lord"
+display_name = "堕落寒霜统领"
+max_hp = 1600.0
+damage = 25.0
+speed = 100.0
+behavior = "boss"
+observe_tag = "寒霜"
+attack = ExtResource("2_atk")
+attack_range = 220.0
+knockback_resist = 0.75
+sprite_frames = ExtResource("3_xkhrp")
+sprite_scale = 2.5

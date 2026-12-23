@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="BoonDef" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/items/boon_def.gd" id="1"]
+[ext_resource type="Texture2D" path="res://assets/art/ui/icon_relic_plume.png" id="2"]
+
+[resource]
+script = ExtResource("1")
+id = "wild_dash"
+patron_id = "patron_wild"
+display_name = "荒野冲势"
+rarity = "rare"
+max_level = 3
+slot = "dash"
+effect_id = "dash_strike_mult"
+param_a = 0.2
+param_b = 0
+icon = ExtResource("2")
+description = "冲刺斩伤害乘区提升（改变手感）。"
+short_effect = "冲刺斩+"

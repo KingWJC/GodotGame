@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="DialogueDef" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/story/dialogue_def.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "rival_hub"
+npc_id = "npc_rival"
+trigger = "hub_visit"
+once = false
+lines = PackedStringArray("（新钉的纸条）", "氏族责任捆着我。你若能证明斡旋不是空话——或许刀会停。")

@@ -1,0 +1,39 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://bany3fpiqpf42"]
+
+[ext_resource type="Texture2D" uid="uid://eimrtp2j5hfg" path="res://assets/art/fx/slash_curved.png" id="1_74go5"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_taw6x"]
+atlas = ExtResource("1_74go5")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3uokd"]
+atlas = ExtResource("1_74go5")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ybayo"]
+atlas = ExtResource("1_74go5")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_j0272"]
+atlas = ExtResource("1_74go5")
+region = Rect2(96, 0, 32, 32)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_taw6x")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3uokd")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ybayo")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_j0272")
+}],
+"loop": 0,
+"name": &"play",
+"speed": 16.0
+}]

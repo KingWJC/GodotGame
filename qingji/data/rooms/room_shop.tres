@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="RoomDef" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/rooms/room_def.gd" id="1_def"]
+
+[resource]
+script = ExtResource("1_def")
+id = "room_shop"
+type = "shop"
+scene = "res://scenes/rooms/room_shop.tscn"
+width_tiles = 24
+height_tiles = 14
+layout = "shop"
+camera_mode = "center"
+wave_min = 0
+wave_max = 0

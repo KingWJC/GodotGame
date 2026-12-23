@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="DialogueDef" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/story/dialogue_def.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "rival_first"
+npc_id = "npc_rival"
+trigger = "first_meet"
+once = true
+lines = PackedStringArray("（留言钉在营地木桩）", "青棘——我认得你的梦想。可寒霜的刀在我手里。", "下次交手，我会尽全力。别让我失望。")

@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="DialogueDef" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/story/dialogue_def.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "boon_first"
+npc_id = "npc_boon"
+trigger = "first_meet"
+once = true
+lines = PackedStringArray("我是祝福使者。", "阵营祝福会改你的打法——同槽只能留一个。")
+unlock_keepsake = ""
